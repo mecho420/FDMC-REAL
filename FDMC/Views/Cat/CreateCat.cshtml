@@ -1,0 +1,34 @@
+﻿@using FDMC.Models;
+@model Cat;
+
+@{
+    ViewData["Title"] = "Add Cat";
+}
+<h1>@ViewData["Title"]</h1>
+
+<p>Use this page to add cats.</p>
+
+<form asp-action="CreateCatForm" method="post">
+    <div class="form-group">
+        <label asp-for="Name"></label>
+        <input type="text" asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+    <div class="form-group
+">
+        <label asp-for="Age"></label>
+        <input type="text" asp-for="Age" class="form-control" />
+        <span asp-validation-for="Age" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Breed"></label>
+        <input type="text" asp-for="Breed" class="form-control" />
+        <span asp-validation-for="Breed" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="ImageURL"></label>
+        <input type="url" asp-for="ImageURL" class="form-control" />
+        <span asp-validation-for="ImageURL" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-primary mt-4">Add Cat</button>
+</form>

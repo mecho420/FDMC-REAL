@@ -1,0 +1,14 @@
+﻿@using FDMC.Models;
+@model Cat;
+
+@{
+    ViewData["Title"] = "CatDetails";
+}
+
+<h1>@Model.Name</h1>
+
+<h3>@Model.Age</h3>
+
+<h3>@Model.Breed</h3>
+
+<img src="@Model.ImageURL" style="width:400px" />
